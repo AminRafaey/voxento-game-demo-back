@@ -12,6 +12,18 @@ export class Player extends Schema {
   @type("uint16")
   public health: number = 1000;
 
+  @type("boolean")
+  public finished: boolean = false;
+
+  @type("uint16")
+  public finishRank: number = 0;
+
+  @type("string")
+  public result: string = "";
+
+  @type("uint16")
+  public score: number = 0;
+
   public setHealth(next: number) {
     this.health = Math.max(0, Math.min(this.maxHealth, Math.floor(next)));
   }
